@@ -21,7 +21,7 @@ Several web searches for a recent, genuinely hot story that fits the niche; pref
 ## 2. Article package (in this order)
 1. Tags (existing first) 2. Image suggestion (real licensable photo or clear description; never a fabricated scene presented as real) 3. Title 4. Subtitle 5. Body 6. The line "If you notice any inaccuracies, reply to this email and I will correct them." just before Sources 7. Sources 8. Instagram promo caption (separate).
 
-Rules: human sounding prose, short paragraphs, concrete details, no hype filler. No dashes as punctuation in prose (no em dash, en dash or spaced hyphen). Inline Chicago author-date citations like (Source, 2024) with a matching Sources list. Instagram caption: first 125 characters hook on their own, say it is a free weekly deep dive with the link in bio, at most 5 hashtags.
+Rules: human sounding prose, short paragraphs, concrete details, no hype filler. No dashes as punctuation in prose (no em dash, en dash or spaced hyphen). Inline Chicago author-date citations like (Source, 2024) with a matching Sources list. Instagram caption: first 125 characters hook on their own, say it is a free weekly deep dive, at most 5 hashtags, and end the body (before the hashtags) with exactly this line: "Join 10,000+ others and read the full story in our free newsletter." (owner's instruction 2026-11-30, use every week; do not use the old "Get the full story, with sources... Link in bio!" line in captions).
 
 Deliver the package as a Docs artifact and send a short message with the link and title (use SendUserMessage in unattended runs).
 
