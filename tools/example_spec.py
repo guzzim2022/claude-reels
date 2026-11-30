@@ -1,4 +1,4 @@
-import json, math
+import json, math, sys
 beats=[]
 # ---------- S0: arch build ----------
 def sector(cx,cy,r1,r2,a1,a2):
@@ -102,5 +102,5 @@ tl.fromTo('#c2',{x:-130,opacity:0},{x:0,opacity:1,duration:0.3,ease:'power4.out'
 tl.fromTo('#cb',{y:60,opacity:0},{y:0,opacity:1,duration:0.3,ease:'expo.out'},@T+0.5);
 """
 beats.append(dict(voice="Get the full story, with sources, in our free newsletter. Link in bio!",visual=v3,js=js3,sfx=[0.55]))
-json.dump(dict(voice="am_michael",speed=1.08,beats=beats),open("spec3.json","w"))
+json.dump(dict(voice="am_michael",speed=1.08,beats=beats),open(sys.argv[1] if len(sys.argv)>1 else "spec.json","w"))
 print("ok")
